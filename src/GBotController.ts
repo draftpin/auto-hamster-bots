@@ -303,7 +303,13 @@ export class GBotController extends EventEmitter {
       if (DEV) {
         if (device.viewport.height > 800 || device.viewport.height < 600) {
           device.viewport.height = 700 + Math.floor(Math.random() * 25)
-        }  
+        }
+        // Headed Chromium sizes cross-origin mini-app iframes at ~1/deviceScaleFactor
+        // of the frame (app drawn in a small top-left box), so keep DPR at 1 in DEV
+        if (device.deviceScaleFactor !== 1) {
+          dbg(`DEV: deviceScaleFactor ${device.deviceScaleFactor} -> 1`)
+          device.deviceScaleFactor = 1
+        }
       }
       
       return device
