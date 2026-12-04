@@ -1,0 +1,16 @@
+{
+  // https://www.typescriptlang.org/tsconfig#compilerOptions
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "lib": ["esnext", "dom"],
+    "module": "nodenext",
+    "preserveConstEnums": true,
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "sourceMap": true,
+    "target": "esnext",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

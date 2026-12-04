@@ -1,0 +1,26 @@
+// Rename this file to users.ts
+
+export const myUsers = {
+    
+    "user1": true,
+    
+    "user2": {
+        // proxy: 'socks5://somesocks5host:7542',
+        // deviceName: 'iPhone X',
+        // deviceName: 'Microsoft Lumia 950', // Boom ads works
+        deviceName: 'Nexus 7',
+        // includeBots: [ 'Dogiators', 'Time Farm', 'Blum', 'CityHolder', 'Bums', 'Wagmi', 'Llamaville', 'TapCoins', 'CatsDogs', 'TVerse' ],
+        // excludeBots: [ 'Time Farm' ]
+    },
+    
+    "user3": {
+        // proxy: 'http://somehttphost:7893:login:pass',
+        deviceName: 'Galaxy S9+',
+        // includeBots: [ 'Bums' ] // 'Time Farm' ] //'Blum', 'Yumify' - airdrop 
+    },
+    "anyUser": {
+        deviceName: 'Pixel 5',
+    },
+    
+    // "badUser": true
+}

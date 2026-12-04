@@ -1,0 +1,1 @@
+deno run --unstable-sloppy-imports --allow-env --allow-sys --allow-net --allow-read --allow-write --allow-run --allow-ffi src/playwright.ts $1 $2 $3
