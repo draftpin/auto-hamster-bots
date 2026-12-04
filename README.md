@@ -1,4 +1,4 @@
-# play-crypto-bots
+# auto-hamster-bots (play-crypto-bots)
 
 Playwright automation for Telegram Mini App games (tap-to-earn and farming bots). It logs into Telegram Web with saved sessions and goes through each of your accounts. For every game it collects rewards, completes the configured tasks and runs a game-specific autoplay script.
 
